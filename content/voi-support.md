@@ -1,12 +1,12 @@
 # Voi Support
 
-Voi is a simple podcast player for your Mac. Find an answer below, or write to us. We read every message.
+Voi is a podcast player for iPhone and Mac that skips the ads for you. Find an answer below, or write to us. We read every message.
 
 ## Contact us
 
 Email: **[wzy@ihanghai.com](mailto:wzy@ihanghai.com)**
 
-Is something wrong with an episode? In Voi, open **Voi > About Voi** and choose **Report a Problem…**. It opens an email with the episode already filled in. You see the email before you send it.
+Is something wrong with an episode? In Voi, open **About** (on the Mac: **Voi > About Voi**) and choose **Report a Problem**. It opens an email with the episode already filled in. You see the email before you send it.
 
 ## About Voi
 
@@ -26,7 +26,7 @@ Voi also skips the ads in an episode for you, and lists the episode's sponsors b
 
 ![Voi after it skipped the ads of an episode](/voi/04-ads.jpg)
 
-Voi is free, and it follows your Mac's light or dark appearance.
+Voi follows your device's light or dark appearance.
 
 ![Voi in dark mode](/voi/05-dark.jpg)
 
@@ -41,8 +41,11 @@ Space plays and pauses. Command-Left Arrow goes back 15 seconds and Command-Righ
 **I closed the window. How do I get it back?**
 The audio goes on when the window is closed. Click Voi's icon in the Dock, or choose **Window > Voi**.
 
-**Is Voi free?**
-Yes. Voi has no subscription and no in-app purchase.
+**Does Voi cost anything?**
+Voi is free to download, and your first ad skips on each device are free. After them, a Voi subscription is needed to start new episodes: Voi Annual at $29.99 a year with a 1-week free trial for new subscribers, or Voi Monthly at $7.99 a month (US prices). One subscription works on your iPhone and your Mac with the same Apple Account.
+
+**How do I cancel or restore my subscription?**
+Cancel in Settings > your name > Subscriptions on iPhone, or in the App Store > your name > Account Settings > Subscriptions on Mac; you keep it until the end of the period you paid for. To avoid a charge after a free trial, cancel at least 24 hours before the trial ends. Refunds are Apple's: reportaproblem.apple.com. On a new device, choose Restore on Voi's paywall (on the Mac also in the Voi menu).
 
 **Do I need an account?**
 No. Voi has no sign-up and asks for no name or email.
@@ -51,16 +54,16 @@ No. Voi has no sign-up and asks for no name or email.
 Our server marks where the ads are in each episode. While an episode plays, Voi compares the audio it downloads with those marks and moves past each ad. There is nothing to tap.
 
 **Does Voi use my microphone?**
-No. Voi never uses the microphone, and no audio leaves your Mac.
+No. Voi never uses the microphone, and no audio leaves your iPhone or Mac.
 
 **An ad played, or Voi skipped part of the show.**
 Some shows insert different ads for different listeners, and a new episode can take a short time to be checked. Please use **Report a Problem…** while that episode is open, so we can see where it happened.
 
 **What data does Voi collect?**
-None. The details are in our [Privacy Policy](/voi/privacy/). Use of Voi is covered by our [Terms of Service](/voi/terms/).
+Voi for Mac collects none. Voi for iPhone tells Meta when it is installed and used, so we can see which of our ads on Facebook and Instagram work; you choose whether that includes your advertising identifier when iOS asks. No show or episode names are sent. The details are in our [Privacy Policy](/voi/privacy/). Use of Voi is covered by our [Terms of Use](/voi/terms/).
 
 **What does Voi need?**
-A Mac with Apple silicon and macOS 26 or later.
+An iPhone with iOS 26 or later, or a Mac with Apple silicon and macOS 26 or later.
 
 ## Publisher
 

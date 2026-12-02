@@ -4,7 +4,7 @@ import support from '@/content/voi-support.md?raw'
 useHead({
   title: "Voi Support | Apollo Apps Inc",
   meta: [
-    { name: "description", content: "Help, contact and answers for Voi, the podcast player for the Mac." },
+    { name: "description", content: "Help, contact and answers for Voi, the podcast player for iPhone and Mac." },
   ],
 });
 

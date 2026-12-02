@@ -2,9 +2,9 @@
 import terms from '@/content/voi-terms-of-service.md?raw'
 
 useHead({
-  title: "Voi Terms of Service | Apollo Apps Inc",
+  title: "Voi Terms of Use | Apollo Apps Inc",
   meta: [
-    { name: "description", content: "The terms for using the Voi podcast app for the Mac." },
+    { name: "description", content: "The terms for using Voi, the podcast app for iPhone and Mac, and its subscription." },
   ],
 });
 

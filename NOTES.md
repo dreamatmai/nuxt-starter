@@ -60,12 +60,15 @@ before anything touches production.
   show's public RSS feed and Apple Podcasts page, for App Review. Served as is at
   https://voyagersoftwarecorp.com/voy/podcast-sources.csv (2026-11-19).
 - `content/voi-privacy-policy.md`, `content/voi-terms-of-service.md` — the legal pages of Voi, the
-  free Mac app published by Apollo Apps Inc (another developer account; it only shares this host),
-  served at https://voyagersoftwarecorp.com/voi/privacy and /voi/terms by `pages/voi/*.vue`
-  (2026-11-25). They use `layouts/voi.vue`, which has its own header and footer, so the pages do
-  not name Voyager. This site's copies are the source; podskip's `podskip/docs/voi-privacy-policy.md`
-  mirrors the policy.
-- `content/voi-support.md` — Voi's support page for App Review, served at
+  podcast app for iPhone and Mac (with a subscription) published by Apollo Apps Inc (another
+  developer account; it only shares this host), served at https://voyagersoftwarecorp.com/voi/privacy
+  and /voi/terms by `pages/voi/*.vue` (2026-11-25; the iPhone and Mac edition 2026-12-01,
+  TeamApolloGitHub/podskip#787). They use `layouts/voi.vue`, which has its own header and footer, so
+  the pages do not name Voyager. podskip's `podskip/docs/voi-privacy-policy.md` mirrors the policy,
+  and `content/voi-terms-of-service.md` is the Terms of Use, mirrored in podskip's
+  `podskip/docs/voi-terms.md` (the file name stays; the URL stays /voi/terms). Change both sides
+  together; the recipe is podskip's `podskip/docs/assets/voi-store-v1/README.md`, "Publishing the pages".
+- `content/voi-support.md` — Voi's support page (iPhone and Mac) for App Review, served at
   https://voyagersoftwarecorp.com/voi/support by `pages/voi/support.vue` on the `voi` layout; its
   five screenshots are `public/voi/0*.jpg`, made from the store set of podskip's
   `podskip/docs/assets/voi-mac-store-v1/` (2026-11-25, TeamApolloGitHub/podskip#785).
