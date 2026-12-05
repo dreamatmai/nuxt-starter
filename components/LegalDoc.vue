@@ -19,6 +19,7 @@ const html = marked.parse(props.markdown, { breaks: true })
 @reference "tailwindcss";
 .policy :deep(h1) { @apply text-4xl font-bold text-zinc-800 mb-6; }
 .policy :deep(h2) { @apply text-2xl font-bold text-zinc-800 mt-10 mb-4; }
+.policy :deep(h3) { @apply text-xl font-semibold text-zinc-800 mt-8 mb-3; }
 .policy :deep(p) { @apply my-4 leading-relaxed; }
 .policy :deep(ul) { @apply list-disc pl-6 my-4 space-y-2; }
 .policy :deep(a) { @apply text-green-600 underline; }
