@@ -1,6 +1,6 @@
 # Voy Privacy Policy
 
-**Effective date:** December 5, 2026
+**Effective date:** December 8, 2026
 
 ## Who we are
 
@@ -23,7 +23,7 @@ We built Voy to collect as little as possible. You do not need an account, and V
 | Account | None | None | None |
 | Price | Free trial and free skips, then a subscription through Apple | Free trial and free skips, then a subscription through Google Play | Free; no subscription |
 | Subscription service | Apple and RevenueCat | Google Play and RevenueCat | None |
-| Advertising measurement | Meta | Meta, TikTok and Google (Firebase) | None |
+| Advertising measurement | Meta | Meta, Singular and Google (Firebase) | None |
 | Crash reports and usage statistics | None | Google (Firebase) | None |
 | Advertising identifier | Only if you allow tracking | Yes, unless you delete it in Android settings | Never |
 | Sync or backup of listening history | Your iCloud, if signed in | Android's backup to your Google Account, if turned on | No sync; on Fire tablets, Fire OS's backup to your Amazon account, if turned on |
@@ -41,7 +41,7 @@ Voy has no accounts and does not ask for your name, email address, phone number,
 | Requests for the show catalog and an episode's ad-skip data | Our servers receive them | Yes, to our servers | Deliver the catalog and skip data |
 | Audio and artwork requests | The podcast's own host receives them | Yes, to the podcast's host | Play the episode and show its artwork |
 | Subscription and free trial (iPhone and Android) | Apple or Google Play, and RevenueCat | Yes, to Apple or Google and to RevenueCat | Sell the subscription and know that you have it |
-| App install, app opens, in-app events, and trial and subscription events (iPhone and Android) | Meta; on Android also TikTok and Google | Yes, to those ad networks | Measure our ads |
+| App install, app opens, in-app events, and trial and subscription events (iPhone and Android) | Meta; on Android also Singular (our measurement partner, which reports to the ad networks we advertise on) and Google | Yes, to those companies | Measure our ads |
 | Crash reports and usage statistics (Android) | Google (Firebase) | Yes, to Google | Fix crashes and see how the app is used |
 | Problem reports you choose to send | Our support email | Only if you send the email | Fix the problem you report |
 
@@ -66,13 +66,13 @@ Ad detection happens on your device. Our servers analyze each episode ahead of t
 
 **Subscription and free trial (iPhone and Android).** Voy offers auto-renewing subscriptions, such as an annual plan with a free trial and a monthly plan, and a few free ad skips before you subscribe. On iPhone they are sold through Apple's App Store; on Android, through Google Play. Apple or Google handles payment and billing; we never see your payment details, name, Apple Account, or Google Account.
 
-We use **RevenueCat** to manage subscriptions. The app creates a random ID for your device (it is not linked to your name, email, or advertising identifier) and gives it to RevenueCat. RevenueCat receives your purchase and subscription records from Apple or Google under that ID, together with basic device and app information such as the device model, operating system, app version, country, and IP address. The app also sends RevenueCat the number of free skips you used and the time they saved. RevenueCat processes this for us, under the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/).
+We use **RevenueCat** to manage subscriptions. The app creates a random ID for your device (it is not linked to your name, email, or advertising identifier) and gives it to RevenueCat. On Android, the app also gives RevenueCat the device ID that Singular assigns (see "Advertising measurement"), so that RevenueCat can report your trial and subscription events to Singular. RevenueCat receives your purchase and subscription records from Apple or Google under that ID, together with basic device and app information such as the device model, operating system, app version, country, and IP address. The app also sends RevenueCat the number of free skips you used and the time they saved. RevenueCat processes this for us, under the [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/).
 
 The **Fire edition** is free. It has no subscription, no free-skip counter, no paywall, and no RevenueCat.
 
 ## Advertising measurement (iPhone and Android)
 
-We advertise Voy on networks such as Facebook, Instagram, TikTok, and Google. To learn which ads lead to installs and use, the iPhone and Android editions include the software development kits (SDKs) of the ad networks we use. **The Fire edition contains no ad network SDK and sends nothing to any ad network.**
+We advertise Voy on networks such as Facebook, Instagram, Google, TikTok, X, Snapchat, and Reddit. To learn which ads lead to installs and use, the iPhone and Android editions include the software development kits (SDKs) of Meta and, on Android, of Google and of Singular, a measurement partner that reports to the other ad networks for us. **The Fire edition contains no ad network SDK and sends nothing to any ad network.**
 
 **What is sent.** That the app was installed and opened, plus in-app events with no show or episode titles or names attached: a show page opened, an episode page opened, playback started, an ad skipped (with the seconds saved), the first ad skip, the welcome screens completed, the subscription screen shown (and from where), listening milestones (minutes listened), a free skip used, and the free skips used up. Trial starts and subscription purchases and renewals are also reported, with the product, price and currency and, on iPhone, the transaction and trial details. These reports never include your payment card, Apple Account, or Google Account. The SDKs also send device information such as model, operating-system version, app version, and IP address, and may send crash data about their own code.
 
@@ -80,13 +80,13 @@ We advertise Voy on networks such as Facebook, Instagram, TikTok, and Google. To
 
 - **Your choice.** On first launch, iOS asks whether Voy may track you. If you tap **Allow**, the events include your device's advertising identifier (IDFA), which lets Meta link them to its own records about you. If you tap **Ask App Not to Track**, the IDFA is not sent; the events are still sent without it, and Meta measures campaigns in aggregate through Apple's SKAdNetwork. You can change your answer any time in Settings > Privacy & Security > Tracking.
 
-**On Android: Meta, TikTok, and Google.** The Android edition includes Meta's SDK, TikTok's App Events SDK, and Google Analytics for Firebase. Each receives the events above.
+**On Android: Meta, Singular, and Google.** The Android edition includes Meta's SDK, Singular's SDK, and Google Analytics for Firebase. Each receives the events above.
 
-- **Advertising identifier.** Android has no tracking prompt. These SDKs read your device's advertising ID and send it with the events, which lets each network link them to its own records about you. TikTok's SDK and Google Analytics for Firebase also read the Google Play install referrer, which tells them which ad, if any, led to the install.
+- **Singular.** Singular is a measurement company that works for us. It records the install and each time the app is opened, receives the events above, and works out which ad, if any, led to the install. It then tells the ad network that showed that ad, such as TikTok, X, Snapchat, or Reddit, about the install and the events that followed, so the network can measure our campaign. The app sends Singular trial starts and subscriptions with the product only, never the price; RevenueCat sends Singular the trial conversions, renewals, cancellations and refunds, with the price and currency, under the device ID that Singular assigns. Singular receives no name, email address or account.
+- **Advertising identifier.** Android has no tracking prompt. These SDKs read your device's advertising ID and send it with the events, which lets each network link them to its own records about you. Singular also reads the App Set ID, an identifier that Android limits to the apps of one company, and, only on a device that has neither an advertising ID nor an App Set ID, the Android device ID. Singular and Google Analytics for Firebase also read the Google Play install referrer, which tells them which ad, if any, led to the install.
 - **Your choice.** You can delete or reset your advertising ID at any time in your device's settings (on most devices, Settings > Privacy > Ads, or Settings > Google > Ads). When it is deleted, the SDKs no longer receive it; the events are still sent without it.
-- **What we turned off.** TikTok's SDK can collect more, such as the screens you view, your taps, the layout of the screen, and screenshots, and can read your purchases by itself. We turned all of these off in the app, so TikTok receives only the events above.
 
-**How the ad networks use it.** Each network processes these events to measure and improve our ad campaigns and may use them for its own advertising purposes under its own policy: [Meta's Privacy Policy](https://www.facebook.com/privacy/policy/), [TikTok's Privacy Policy](https://www.tiktok.com/legal/page/global/privacy-policy/en), and [Google's Privacy Policy](https://policies.google.com/privacy). No ad network shows ads inside Voy.
+**How the ad networks use it.** Each network processes these events to measure and improve our ad campaigns and may use them for its own advertising purposes under its own policy: [Meta's Privacy Policy](https://www.facebook.com/privacy/policy/), [Singular's Privacy Policy](https://www.singular.net/privacy-policy/), and [Google's Privacy Policy](https://policies.google.com/privacy). Each ad network that Singular reports to uses that report under its own privacy policy. No ad network shows ads inside Voy.
 
 ## Crash reports and usage statistics (Android)
 
@@ -110,9 +110,10 @@ We do not sell your personal information. We share it only as this table shows.
 | Recipient | Editions | What they receive | Their policy |
 | --- | --- | --- | --- |
 | Meta Platforms | iPhone, Android | Install, app-open, in-app, trial and subscription events; device information; on iPhone the IDFA only if you allow tracking; on Android the advertising ID unless you delete it | [Meta Privacy Policy](https://www.facebook.com/privacy/policy/) |
-| TikTok | Android | Install, app-open, in-app, trial and subscription events; device information; the advertising ID unless you delete it; the install referrer | [TikTok Privacy Policy](https://www.tiktok.com/legal/page/global/privacy-policy/en) |
+| Singular | Android | Install, app-open, in-app, trial and subscription events; device information; the advertising ID unless you delete it, the App Set ID, and the Android device ID only when neither is available; the install referrer. From RevenueCat: subscription events with price and currency | [Singular Privacy Policy](https://www.singular.net/privacy-policy/) |
+| Ad networks we advertise on, such as TikTok, X, Snap and Reddit | Android | From Singular, when one of their ads led to the install: the install and the events after it, with the advertising ID unless you delete it | The policy of each network |
 | Google | Android | Through Firebase: crash reports, usage statistics and events, the advertising ID unless you delete it, the install referrer. Through Google Play: your purchase. Through Android's backup, if it is on: your backed-up app data | [Google Privacy Policy](https://policies.google.com/privacy) |
-| RevenueCat | iPhone, Android | A random device ID, your purchase and subscription records, device and app information; your free-skip counts | [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/) |
+| RevenueCat | iPhone, Android | A random device ID, your purchase and subscription records, device and app information; your free-skip counts; on Android, Singular's device ID | [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/) |
 | Apple | iPhone | Your iCloud sync data and your purchase, as the provider of iCloud and the App Store | [Apple Privacy Policy](https://www.apple.com/legal/privacy/) |
 | Amazon | Fire | Through the Amazon Appstore: your download. Through Fire OS's backup on Fire tablets, if it is on: your backed-up app data | [Amazon Privacy Notice](https://www.amazon.com/privacy) |
 | Podcast hosts and their providers | All | Your IP address, user agent and the episode requested when you play it or view its artwork | The policy of each podcast or host |
@@ -128,7 +129,7 @@ Under some U.S. state laws, sending app events to ad networks for advertising ma
 - **In your iCloud, Google Account or Amazon account backup:** until you delete it. On iPhone: Settings > your name > iCloud > Manage Storage > Voy. On Android: in your device's backup settings or your Google Account's storage. On Fire tablets: in your tablet's backup settings.
 - **On our servers:** we do not store requests by user and do not keep access logs of IP addresses. Our servers record only slow requests, with the route and timing but no URL, address or identifier. These system logs rotate and are overwritten automatically.
 - **Problem reports:** in our support mailbox for as long as needed to handle the report, then deleted.
-- **Meta, TikTok, Google, RevenueCat, Apple and Amazon** keep what they receive under their own policies.
+- **Meta, Singular, the ad networks Singular reports to, Google, RevenueCat, Apple and Amazon** keep what they receive under their own policies.
 
 ## Security
 
@@ -142,7 +143,7 @@ The app talks to our servers and to the services above over encrypted HTTPS conn
 - **Backup (Android and Fire tablets):** turn the device's backup on or off in your device's settings.
 - **Delete everything on the device:** delete the app, or clear its data in your device's app settings. To remove synced or backed-up data, also delete Voy's data from iCloud storage or your Google or Amazon account backup.
 - **Subscription:** on iPhone, manage or cancel in Settings > your name > Subscriptions; on Android, in the Google Play Store app under your profile > Payments & subscriptions > Subscriptions.
-- **Access, deletion and other rights.** Depending on where you live (for example the EU, UK, or California), you may have the right to access, correct, delete, or port your personal information, to object to or restrict its use, and to complain to a data protection authority. Because we have no accounts and keep no per-user records, we usually hold nothing we can link to you; contact us and we will help, including with requests about data that Meta, TikTok, Google, or RevenueCat received through our app. We will not treat you differently for using these rights.
+- **Access, deletion and other rights.** Depending on where you live (for example the EU, UK, or California), you may have the right to access, correct, delete, or port your personal information, to object to or restrict its use, and to complain to a data protection authority. Because we have no accounts and keep no per-user records, we usually hold nothing we can link to you; contact us and we will help, including with requests about data that Meta, Singular, Google, or RevenueCat received through our app. We will not treat you differently for using these rights.
 - **Legal bases (EU/UK):** we process data to provide the app you asked for (contract), for app security, crash reporting and operation (legitimate interests), and for advertising measurement with your consent where the law requires it.
 
 ## Children
