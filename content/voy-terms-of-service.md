@@ -1,6 +1,6 @@
 # Voy Terms of Service
 
-**Effective date:** December 5, 2026
+**Effective date:** December 15, 2026
 
 These Terms of Service ("Terms") are an agreement between you and Voyager Software Corporation ("Voyager", "we", "us"), the publisher of Voy, a podcast player that skips ads for you. Voy is available for iPhone from Apple's App Store, for Android phones and tablets from Google Play, and for Amazon Fire TV and Fire tablets from the Amazon Appstore (the "Fire edition"). These Terms cover every edition of the Voy app, its supporting servers, and this website (together, the "Service"). By downloading or using Voy you agree to these Terms. If you do not agree, do not use the Service.
 
@@ -22,18 +22,21 @@ We grant you a personal, non-exclusive, non-transferable, revocable license to u
 
 We may update, change, or stop any part of the Service at any time.
 
-## Subscription and free trial
+## Purchases and subscriptions
 
-On iPhone and Android, some features of Voy require a paid subscription, sold as an auto-renewing subscription (for example yearly or monthly) through Apple's App Store on iPhone and through Google Play on Android. Before you subscribe you may get a few free ad skips, and new subscribers may be offered a free trial. The plans, the length of any trial and the prices are shown in the app before you subscribe.
+How you pay for Voy depends on the edition.
+
+The **iPhone edition** is a paid app. You buy it once through Apple's App Store. It has no subscription and no in-app purchases.
+
+On **Android**, some features of Voy require a paid subscription, sold as an auto-renewing subscription (for example yearly or monthly) through Google Play. Before you subscribe you may get a few free ad skips, and new subscribers may be offered a free trial. The plans, the length of any trial and the prices are shown in the app before you subscribe.
 
 The **Fire edition** is free. It has no subscription and no in-app purchases.
 
 **On iPhone (Apple's App Store):**
 
-- **Billing.** Apple charges your Apple Account when you confirm the purchase, or when the free trial ends if you started one. We never see your payment details.
-- **Automatic renewal.** The subscription renews automatically at the end of each period at the then-current price unless you turn off auto-renew at least 24 hours before the end of the current period. Apple charges the renewal within the 24 hours before the period ends.
-- **Cancelling.** Manage or cancel in Settings > your name > Subscriptions. Cancelling stops future renewals; you keep access until the end of the period you paid for. To avoid being charged when a free trial ends, cancel at least 24 hours before it ends.
-- **Price changes.** If the price changes, Apple will tell you in advance and, where required, ask for your consent before renewing at the new price.
+- **Billing.** Apple charges your Apple Account once, when you confirm the purchase. The price is shown on the App Store before you buy. We never see your payment details.
+- **No renewal.** The purchase does not renew, and there is nothing to cancel.
+- **Your other devices.** The purchase belongs to your Apple Account. You can download Voy again on an iPhone signed in to the same Apple Account without paying again, as Apple's rules allow.
 - **Refunds.** Purchases are handled by Apple, and refund requests go to Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com). We cannot issue refunds ourselves.
 
 **On Android (Google Play):**
@@ -60,7 +63,7 @@ Voy, its software, design, name, and logo, and our ad-detection data are owned b
 
 ## Third-party services
 
-Voy works with services run by others, including Apple (the App Store and iCloud), Google (Google Play, Android backup, and Firebase), Amazon (the Amazon Appstore), RevenueCat (subscription management), podcast hosts, and ad networks such as Meta and TikTok (advertising measurement), as described in the Privacy Policy. Their own terms and policies apply to your use of them, and we are not responsible for them.
+Voy works with services run by others, including Apple (the App Store and iCloud), Google (Google Play, Android backup, and Firebase), Amazon (the Amazon Appstore), podcast hosts, and, in the Android edition, RevenueCat (subscription management) and ad networks such as Meta and TikTok (advertising measurement), as described in the Privacy Policy. Their own terms and policies apply to your use of them, and we are not responsible for them.
 
 ## Disclaimers
 
@@ -72,7 +75,7 @@ To the fullest extent the law allows, Voyager will not be liable for any indirec
 
 ## Ending these Terms
 
-You can stop using Voy at any time by deleting it; if you subscribed, remember to cancel your subscription in your iPhone's Settings or in Google Play if you do not want it to renew. We may suspend or end your access if you break these Terms. Sections that by their nature should survive (such as ownership, disclaimers, limitation of liability, and governing law) continue after these Terms end.
+You can stop using Voy at any time by deleting it; if you subscribed on Android, remember to cancel your subscription in Google Play if you do not want it to renew. We may suspend or end your access if you break these Terms. Sections that by their nature should survive (such as ownership, disclaimers, limitation of liability, and governing law) continue after these Terms end.
 
 ## App store terms
 

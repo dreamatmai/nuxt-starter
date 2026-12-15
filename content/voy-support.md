@@ -22,22 +22,19 @@ Some shows insert different ads for different listeners, and new episodes can ta
 **Why can't I find a show?**
 Voy carries a catalog of shows we can check for ads, and it grows over time. To ask for a show, email us its name.
 
-## Subscription
+## Buying Voy
 
-**Is Voy free?**
-You get 5 free ad skips to try it. After that, a Voy subscription keeps ads skipped on every episode. Plans, prices and any free trial show in the app before you buy.
+**What does Voy cost?**
+Voy for iPhone is a paid app. You buy it once on the App Store, at the price shown there. There is no subscription and nothing more to buy inside the app. Every ad Voy finds is skipped from the first episode.
 
-**How do I cancel?**
-Apple handles billing. On your iPhone, open **Settings > your name > Subscriptions > Voy** and tap Cancel Subscription. Cancel at least 24 hours before the renewal date to avoid the next charge. You keep access until the period ends.
-
-**I paid, but Voy asks me to subscribe again.**
-
-- Make sure you are signed in with the same Apple Account you used to buy.
-- Tap **Restore Purchases** on the subscription screen.
-- If that does not help, email us with the date of purchase. Do not send card details.
+**I bought Voy. How do I get it on a new iPhone?**
+Sign in with the Apple Account you used to buy it, then download Voy from the App Store again. You do not pay a second time.
 
 **How do I get a refund?**
 Apple processes refunds for App Store purchases. Request one at [reportaproblem.apple.com](https://reportaproblem.apple.com).
+
+**I use Voy on Android.**
+Voy for Android is sold as a subscription through Google Play. Manage or cancel it in the Google Play Store app under your profile > Payments & subscriptions > Subscriptions.
 
 ## Your listening
 
