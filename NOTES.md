@@ -72,3 +72,8 @@ before anything touches production.
   https://voyagersoftwarecorp.com/voi/support by `pages/voi/support.vue` on the `voi` layout; its
   five screenshots are `public/voi/0*.jpg`, made from the store set of podskip's
   `podskip/docs/assets/voi-mac-store-v1/` (2026-11-25, TeamApolloGitHub/podskip#785).
+- `public/voi/podcast-sources.pdf`, `public/voi/podcast-sources.csv` — the list of shows Voi plays
+  (937 on 2026-12-15), with each show's public RSS feed and Apple Podcasts page, for App Review
+  (Guideline 5.2.3, stevenwireless/podskip#1001). Served as is at
+  https://voyagersoftwarecorp.com/voi/podcast-sources.pdf and `.csv`. The scripts that made them are
+  on the M1 Max in `~/Documents/claude/podskip-evidence/5.2.3-voi-2026-12-15/`.
