@@ -1,5 +1,7 @@
 # Voy Support
 
+**Last updated:** December 15, 2026
+
 Help with Voy, the podcast player for iPhone that skips ads for you. Find an answer below, or write to us. We read every message.
 
 ## Contact us

@@ -36,10 +36,10 @@ Voy has no accounts and does not ask for your name, email address, phone number,
 | --- | --- | --- | --- |
 | Listening history: which episodes you played, your position in each, finished or not, your 20 most recent shows | On your device; on iPhone, also your private iCloud if you are signed in; on Android and Fire tablets, also your device backup if it is turned on | Only to your own iCloud, Google Account or Amazon account backup | Resume where you left off |
 | Playback speed and other app settings | On your device; on Android and Fire tablets, also your device backup if it is turned on | Only to your own backup | Remember your settings |
-| Time saved by skipped ads | On your device | No | Show you the time saved |
+| Time saved by skipped ads (iPhone and Fire) | On your device | No | Show you the time saved |
 | Free skips used and time saved (Android) | On your device; the counts also go to RevenueCat | Yes, to RevenueCat | Count your free ad skips before you subscribe |
 | Ad-skip data and cached audio for episodes you open | On your device (temporary cache) | No | Find and skip ads |
-| Requests for the show catalog and an episode's ad-skip data | Our servers receive them | Yes, to our servers | Deliver the catalog and skip data |
+| Requests for the show catalog, the app's configuration and an episode's ad-skip data | Our servers receive them | Yes, to our servers | Deliver the catalog, the configuration and the skip data |
 | Audio and artwork requests | The podcast's own host receives them | Yes, to the podcast's host | Play the episode and show its artwork |
 | Purchase of the app (iPhone) | Apple | Apple handles it; the app itself sends nothing about it | Sell the app |
 | Subscription and free trial (Android) | Google Play and RevenueCat | Yes, to Google and to RevenueCat | Sell the subscription and know that you have it |
@@ -99,11 +99,11 @@ Neither receives your name or your email address. Google processes this data und
 
 ## Voy for iPhone
 
-The iPhone edition of Voy is a paid app with no account, no subscription, no in-app purchases, and no advertising software. It does not contain any ad network's SDK, does not ask to track you, and does not read your device's advertising identifier. Your listening history and playback positions stay on your iPhone and, if you are signed in to iCloud, in your private iCloud (see "Sync, backup and how you pay"). The app requests the show catalog and each episode's ad-skip data from our servers, and the audio and artwork from the podcast's own host, as described above; those requests carry no account, user, or device identifier. The app sends nothing else. To delete everything, delete the app and remove Voy's data in Settings > your name > iCloud > Manage Storage.
+The iPhone edition of Voy is a paid app with no account, no subscription, no in-app purchases, and no advertising software. It does not contain any ad network's SDK, does not ask to track you, and does not read your device's advertising identifier. Your listening history and playback positions stay on your iPhone and, if you are signed in to iCloud, in your private iCloud (see "Sync, backup and how you pay"). The app requests the show catalog, its configuration and each episode's ad-skip data from our servers, and the audio and artwork from the podcast's own host, as described above; those requests carry no account, user, or device identifier. The app sends nothing else. To delete everything, delete the app and remove Voy's data in Settings > your name > iCloud > Manage Storage.
 
 ## Voy for Amazon Fire TV and Fire tablets
 
-The Fire edition of Voy is free and has no account, no subscription, and no advertising software. It does not contain any ad network's SDK and does not read your device's advertising identifier. Your listening history and playback positions are not synced; they stay on the device and, on Fire tablets with backup turned on, in your device backup (see "Sync, backup and how you pay"). The app requests the show catalog and each episode's ad-skip data from our servers, and the audio and artwork from the podcast's own host, as described above; those requests carry no account, user, or device identifier. The app sends nothing else. To delete everything, uninstall the app or clear its data in Settings > Applications > Manage Installed Applications.
+The Fire edition of Voy is free and has no account, no subscription, and no advertising software. It does not contain any ad network's SDK and does not read your device's advertising identifier. Your listening history and playback positions are not synced; they stay on the device and, on Fire tablets with backup turned on, in your device backup (see "Sync, backup and how you pay"). The app requests the show catalog, its configuration and each episode's ad-skip data from our servers, and the audio and artwork from the podcast's own host, as described above; those requests carry no account, user, or device identifier. The app sends nothing else. To delete everything, uninstall the app or clear its data in Settings > Applications > Manage Installed Applications.
 
 Amazon delivers the app to you through the Amazon Appstore, under [Amazon's Privacy Notice](https://www.amazon.com/privacy). The app itself sends Amazon nothing; only Fire OS's own backup, if it is turned on, stores the app's data with Amazon.
 
