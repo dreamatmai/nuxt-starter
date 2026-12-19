@@ -1,8 +1,8 @@
 # Voy Terms of Service
 
-**Effective date:** December 15, 2026
+**Effective date:** December 19, 2026
 
-These Terms of Service ("Terms") are an agreement between you and Voyager Software Corporation ("Voyager", "we", "us"), the publisher of Voy, a podcast player that skips ads for you. Voy is available for iPhone from Apple's App Store, for Android phones and tablets from Google Play, and for Amazon Fire TV and Fire tablets from the Amazon Appstore (the "Fire edition"). These Terms cover every edition of the Voy app, its supporting servers, and this website (together, the "Service"). By downloading or using Voy you agree to these Terms. If you do not agree, do not use the Service.
+These Terms of Service ("Terms") are an agreement between you and Voyager Software Corporation ("Voyager", "we", "us"), the publisher of Voy, a podcast player that skips ads for you. Voy is available for iPhone from Apple's App Store, for Android phones and tablets from Google Play, for Amazon Fire TV and Fire tablets from the Amazon Appstore (the "Fire edition"), and for Windows 10 and Windows 11 PCs from the Microsoft Store. These Terms cover every edition of the Voy app, its supporting servers, and this website (together, the "Service"). By downloading or using Voy you agree to these Terms. If you do not agree, do not use the Service.
 
 Our [Privacy Policy](/voy/privacy/) explains what information the Service handles, and is part of these Terms.
 
@@ -12,7 +12,7 @@ You must be at least 13 years old (or the minimum age in your country) to use Vo
 
 ## Your license
 
-We grant you a personal, non-exclusive, non-transferable, revocable license to use Voy on devices that you own or control, as permitted by the rules of the store you got it from: on Apple devices, the Usage Rules in Apple's Media Services Terms and Conditions; on Android devices, the Google Play Terms of Service; on Amazon devices, the Amazon Appstore terms. You may not:
+We grant you a personal, non-exclusive, non-transferable, revocable license to use Voy on devices that you own or control, as permitted by the rules of the store you got it from: on Apple devices, the Usage Rules in Apple's Media Services Terms and Conditions; on Android devices, the Google Play Terms of Service; on Amazon devices, the Amazon Appstore terms; on Windows PCs, the Microsoft Store terms. You may not:
 
 - copy, modify, or create derivative works of the app;
 - reverse engineer, decompile, or try to extract its source code, except where the law allows it despite this limit;
@@ -28,7 +28,7 @@ How you pay for Voy depends on the edition.
 
 The **iPhone edition** is a paid app. You buy it once through Apple's App Store. It has no subscription and no in-app purchases.
 
-On **Android**, some features of Voy require a paid subscription, sold as an auto-renewing subscription (for example yearly or monthly) through Google Play. Before you subscribe you may get a few free ad skips, and new subscribers may be offered a free trial. The plans, the length of any trial and the prices are shown in the app before you subscribe.
+On **Android** and on **Windows**, some features of Voy require a paid subscription, sold as an auto-renewing subscription (for example yearly or monthly) through Google Play on Android and through the Microsoft Store on Windows. Before you subscribe you may get a few free ad skips, and new subscribers may be offered a free trial. The plans, the length of any trial and the prices are shown in the app before you subscribe.
 
 The **Fire edition** is free. It has no subscription and no in-app purchases.
 
@@ -47,6 +47,14 @@ The **Fire edition** is free. It has no subscription and no in-app purchases.
 - **Price changes.** If the price changes, Google Play will tell you in advance and, where required, ask for your consent before renewing at the new price.
 - **Refunds.** Purchases are handled by Google Play under [Google Play's refund policies](https://support.google.com/googleplay/answer/2479637); request a refund through Google Play. We cannot issue refunds ourselves.
 
+**On Windows (Microsoft Store):**
+
+- **Billing.** Microsoft charges the payment method in your Microsoft account when you confirm the purchase, or when the free trial ends if you started one. We never see your payment details.
+- **Automatic renewal.** The subscription renews automatically at the end of each period at the then-current price until you cancel it.
+- **Cancelling.** Manage or cancel at [account.microsoft.com/services](https://account.microsoft.com/services), or from Manage Subscription in About Voy. Cancelling stops future renewals; you keep access until the end of the period you paid for. If you cancel before a free trial ends, you are not charged. Uninstalling Voy does not cancel the subscription.
+- **Price changes.** If the price changes, Microsoft will tell you in advance and, where required, ask for your consent before renewing at the new price.
+- **Refunds.** Purchases are handled by Microsoft under the Microsoft Store's refund rules; request a refund from your Microsoft account's order history or from Microsoft Support. We cannot issue refunds ourselves.
+
 ## Podcasts and ad skipping
 
 Voy plays podcasts published by others. Episodes, artwork, and show information come from each podcast's own feed and host, and belong to their creators. We do not own, host, or control that content and are not responsible for it, including any ads the host places in it. Your use of a podcast may also be subject to its creator's terms.
@@ -63,7 +71,7 @@ Voy, its software, design, name, and logo, and our ad-detection data are owned b
 
 ## Third-party services
 
-Voy works with services run by others, including Apple (the App Store and iCloud), Google (Google Play, Android backup, and Firebase), Amazon (the Amazon Appstore), podcast hosts, and, in the Android edition, RevenueCat (subscription management) and ad networks such as Meta and TikTok (advertising measurement), as described in the Privacy Policy. Their own terms and policies apply to your use of them, and we are not responsible for them.
+Voy works with services run by others, including Apple (the App Store and iCloud), Google (Google Play, Android backup, and Firebase), Amazon (the Amazon Appstore), Microsoft (the Microsoft Store), podcast hosts, and, in the Android edition, RevenueCat (subscription management) and ad networks such as Meta and TikTok (advertising measurement), as described in the Privacy Policy. Their own terms and policies apply to your use of them, and we are not responsible for them.
 
 ## Disclaimers
 
@@ -75,7 +83,7 @@ To the fullest extent the law allows, Voyager will not be liable for any indirec
 
 ## Ending these Terms
 
-You can stop using Voy at any time by deleting it; if you subscribed on Android, remember to cancel your subscription in Google Play if you do not want it to renew. We may suspend or end your access if you break these Terms. Sections that by their nature should survive (such as ownership, disclaimers, limitation of liability, and governing law) continue after these Terms end.
+You can stop using Voy at any time by deleting it; if you subscribed on Android or on Windows, remember to cancel your subscription in Google Play or in your Microsoft account if you do not want it to renew. We may suspend or end your access if you break these Terms. Sections that by their nature should survive (such as ownership, disclaimers, limitation of liability, and governing law) continue after these Terms end.
 
 ## App store terms
 
@@ -99,6 +107,10 @@ If you got Voy from Google Play, these Terms are between you and Voyager only, n
 ### Amazon Appstore
 
 If you got Voy from the Amazon Appstore, these Terms are between you and Voyager only, not Amazon. Voyager, not Amazon, is responsible for Voy, its content, and its support. Your use of the Amazon Appstore is also governed by Amazon's own terms for it.
+
+### Microsoft Store
+
+If you got Voy from the Microsoft Store, these Terms are between you and Voyager only, not Microsoft. Voyager, not Microsoft, is responsible for Voy, its content, and its support. Your use of the Microsoft Store, and your purchases through it, are also governed by Microsoft's own terms for it.
 
 ## Governing law and disputes
 

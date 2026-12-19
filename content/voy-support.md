@@ -1,8 +1,8 @@
 # Voy Support
 
-**Last updated:** December 15, 2026
+**Last updated:** December 19, 2026
 
-Help with Voy, the podcast player for iPhone that skips ads for you. Find an answer below, or write to us. We read every message.
+Help with Voy, the podcast player that skips ads for you, on iPhone, Android, Fire and Windows. Find an answer below, or write to us. We read every message.
 
 ## Contact us
 
@@ -37,6 +37,9 @@ Apple processes refunds for App Store purchases. Request one at [reportaproblem.
 
 **I use Voy on Android.**
 Voy for Android is sold as a subscription through Google Play. Manage or cancel it in the Google Play Store app under your profile > Payments & subscriptions > Subscriptions.
+
+**I use Voy on Windows.**
+Voy for Windows gives you a few free ad skips, then it is sold as a subscription through the Microsoft Store, with a free trial for new subscribers. Manage or cancel it at [account.microsoft.com/services](https://account.microsoft.com/services), or from **Manage Subscription** in About Voy. Microsoft handles refunds. Voy for Windows has no Report a Problem button; email us the show, the episode and the time of the problem. Your history stays on your PC and does not sync.
 
 ## Your listening
 

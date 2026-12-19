@@ -1,32 +1,33 @@
 # Voy Privacy Policy
 
-**Effective date:** December 15, 2026
+**Effective date:** December 19, 2026
 
 ## Who we are
 
 Voy is a podcast player that skips ads for you. It is published by Voyager Software Corporation ("Voyager", "we", "us"). This policy explains what information the Voy app and its supporting servers handle, why, and the choices you have.
 
-Voy comes in three editions:
+Voy comes in four editions:
 
 - **Voy for iPhone**, from Apple's App Store.
 - **Voy for Android**, for Android phones and tablets, from Google Play.
 - **Voy for Amazon Fire TV and Fire tablets** (the "Fire edition"), from the Amazon Appstore.
+- **Voy for Windows**, for Windows 10 and Windows 11 PCs, from the Microsoft Store.
 
 The editions skip ads the same way, but they differ in how you pay and in which outside services they use. Where something applies to only one edition, this policy says so.
 
-We built Voy to collect as little as possible. You do not need an account, and Voy shows no ads inside the app. We do not sell your information. The exception to "as little as possible" is advertising measurement in the Android edition: we advertise Voy online, and that edition tells the ad networks we use when the app is installed and used, so we can see which of our ads work. The iPhone and Fire editions do none of this.
+We built Voy to collect as little as possible. You do not need an account, and Voy shows no ads inside the app. We do not sell your information. The exception to "as little as possible" is advertising measurement in the Android edition: we advertise Voy online, and that edition tells the ad networks we use when the app is installed and used, so we can see which of our ads work. The iPhone, Fire and Windows editions do none of this.
 
 ### At a glance
 
-| | iPhone | Android (Google Play) | Fire TV and Fire tablets |
-| --- | --- | --- | --- |
-| Account | None | None | None |
-| Price | A paid app: you buy it once through Apple; no subscription and no in-app purchases | Free trial and free skips, then a subscription through Google Play | Free; no subscription |
-| Subscription service | None | Google Play and RevenueCat | None |
-| Advertising measurement | None | Meta, Singular and Google (Firebase) | None |
-| Crash reports and usage statistics | None | Google (Firebase) | None |
-| Advertising identifier | Never | Yes, unless you delete it in Android settings | Never |
-| Sync or backup of listening history | Your iCloud, if signed in | Android's backup to your Google Account, if turned on | No sync; on Fire tablets, Fire OS's backup to your Amazon account, if turned on |
+| | iPhone | Android (Google Play) | Fire TV and Fire tablets | Windows |
+| --- | --- | --- | --- | --- |
+| Account | None | None | None | None |
+| Price | A paid app: you buy it once through Apple; no subscription and no in-app purchases | Free trial and free skips, then a subscription through Google Play | Free; no subscription | Free skips and a free trial, then a subscription through the Microsoft Store |
+| Subscription service | None | Google Play and RevenueCat | None | The Microsoft Store |
+| Advertising measurement | None | Meta, Singular and Google (Firebase) | None | None |
+| Crash reports and usage statistics | None | Google (Firebase) | None | None |
+| Advertising identifier | Never | Yes, unless you delete it in Android settings | Never | Never |
+| Sync or backup of listening history | Your iCloud, if signed in | Android's backup to your Google Account, if turned on | No sync; on Fire tablets, Fire OS's backup to your Amazon account, if turned on | No sync and no backup; it stays on your PC |
 
 ## Information we handle
 
@@ -34,27 +35,29 @@ Voy has no accounts and does not ask for your name, email address, phone number,
 
 | What | Where it lives | Leaves your device? | Why |
 | --- | --- | --- | --- |
-| Listening history: which episodes you played, your position in each, finished or not, your 20 most recent shows | On your device; on iPhone, also your private iCloud if you are signed in; on Android and Fire tablets, also your device backup if it is turned on | Only to your own iCloud, Google Account or Amazon account backup | Resume where you left off |
+| Listening history: which episodes you played, your position in each, finished or not, your 20 most recent shows | On your device; on iPhone, also your private iCloud if you are signed in; on Android and Fire tablets, also your device backup if it is turned on; on Windows, on your PC only | Only to your own iCloud, Google Account or Amazon account backup | Resume where you left off |
 | Playback speed and other app settings | On your device; on Android and Fire tablets, also your device backup if it is turned on | Only to your own backup | Remember your settings |
 | Time saved by skipped ads (iPhone and Fire) | On your device | No | Show you the time saved |
+| Free skips used and time saved (Windows) | On your PC | No | Count your free ad skips before you subscribe |
 | Free skips used and time saved (Android) | On your device; the counts also go to RevenueCat | Yes, to RevenueCat | Count your free ad skips before you subscribe |
 | Ad-skip data and cached audio for episodes you open | On your device (temporary cache) | No | Find and skip ads |
 | Requests for the show catalog, the app's configuration and an episode's ad-skip data | Our servers receive them | Yes, to our servers | Deliver the catalog, the configuration and the skip data |
 | Audio and artwork requests | The podcast's own host receives them | Yes, to the podcast's host | Play the episode and show its artwork |
 | Purchase of the app (iPhone) | Apple | Apple handles it; the app itself sends nothing about it | Sell the app |
 | Subscription and free trial (Android) | Google Play and RevenueCat | Yes, to Google and to RevenueCat | Sell the subscription and know that you have it |
+| Subscription and free trial (Windows) | Microsoft | Microsoft handles it; the app asks the Microsoft Store on your PC whether your Microsoft account has an active Voy subscription, and sends nothing about it to us | Sell the subscription and know that you have it |
 | App install, app opens, in-app events, and trial and subscription events (Android) | Meta, Singular (our measurement partner, which reports to the ad networks we advertise on) and Google | Yes, to those companies | Measure our ads |
 | Crash reports and usage statistics (Android) | Google (Firebase) | Yes, to Google | Fix crashes and see how the app is used |
 | Problem reports you choose to send | Our support email | Only if you send the email | Fix the problem you report |
 
-A small diagnostic log stays on your device: the current file and the one before it, about 2 MB each (4 MB at most), with the older one replaced as the log grows. It does not leave your device.
+A small diagnostic log stays on your device: the current file and the one before it, about 2 MB each (4 MB at most), with the older one replaced as the log grows. It does not leave your device. On Windows the log holds the last run only.
 
 ## How ad skipping works
 
 Ad detection happens on your device. Our servers analyze each episode ahead of time and publish where its ads are, plus an audio fingerprint of the episode. When you open or play an episode, the app downloads that data and compares it with the audio as it plays, all on the device.
 
 - **No microphone.** Voy never listens to your surroundings. It only analyzes the episode audio it is already playing.
-- **Nothing uploaded.** No audio, fingerprint, or listening data goes from your device to us or to Shazam. Apple's ShazamKit is used, in every edition, only to match against the fingerprints we downloaded.
+- **Nothing uploaded.** No audio, fingerprint, or listening data goes from your device to us or to Shazam. The iPhone, Android and Fire editions use Apple's ShazamKit, and the Windows edition uses our own matching code, only to match against the fingerprints we downloaded.
 - **What our servers can see.** Requesting an episode's ad-skip data tells our servers which episode was requested, from what IP address, and when. To make playback start fast, the app also requests data for the newest episodes when you open a show. These requests carry no account, user, or device identifier.
 - **Podcast hosts.** Episode audio and artwork come straight from the podcast's own host or its hosting provider, as in any podcast app. Those hosts see your IP address, a user agent naming the app and your device's operating system, and which episode you requested. Some hosts insert their own ads into the audio; their privacy policies apply to that.
 
@@ -74,9 +77,13 @@ On Android we use **RevenueCat** to manage subscriptions. The app creates a rand
 
 The **Fire edition** is free. It has no subscription, no free-skip counter, no paywall, and no RevenueCat.
 
+**Windows.** Voy for Windows does not sync or back up anything. Your listening history, settings and free-skip count stay on your PC.
+
+**Subscription and free trial (Windows).** The Windows edition offers auto-renewing subscriptions, such as an annual plan with a free trial and a monthly plan, and a few free ad skips before you subscribe. They are sold through the Microsoft Store. Microsoft handles payment and billing under your Microsoft account; we never see your payment details, name, or Microsoft account. To know whether you subscribe, the app asks the Microsoft Store on your PC. It uses no RevenueCat and no other subscription service, and it sends us nothing about your purchase.
+
 ## Advertising measurement (Android)
 
-We advertise Voy on networks such as Facebook, Instagram, Google, TikTok, X, Snapchat, and Reddit. To learn which ads lead to installs and use, the Android edition includes the software development kits (SDKs) of Meta, of Google and of Singular, a measurement partner that reports to the other ad networks for us. **The iPhone and Fire editions contain no ad network SDK and send nothing to any ad network.** The iPhone edition does not ask to track you and does not read your device's advertising identifier.
+We advertise Voy on networks such as Facebook, Instagram, Google, TikTok, X, Snapchat, and Reddit. To learn which ads lead to installs and use, the Android edition includes the software development kits (SDKs) of Meta, of Google and of Singular, a measurement partner that reports to the other ad networks for us. **The iPhone, Fire and Windows editions contain no ad network SDK and send nothing to any ad network.** The iPhone edition does not ask to track you and does not read your device's advertising identifier.
 
 **What is sent.** That the app was installed and opened, plus in-app events with no show or episode titles or names attached: a show page opened, an episode page opened, playback started, an ad skipped (with the seconds saved), the first ad skip, the welcome screens completed, the subscription screen shown (and from where), listening milestones (minutes listened), a free skip used, and the free skips used up. Trial starts and subscription purchases and renewals are also reported, with the product, price and currency. These reports never include your payment card or Google Account. The SDKs also send device information such as model, operating-system version, app version, and IP address, and may send crash data about their own code.
 
@@ -107,6 +114,12 @@ The Fire edition of Voy is free and has no account, no subscription, and no adve
 
 Amazon delivers the app to you through the Amazon Appstore, under [Amazon's Privacy Notice](https://www.amazon.com/privacy). The app itself sends Amazon nothing; only Fire OS's own backup, if it is turned on, stores the app's data with Amazon.
 
+## Voy for Windows
+
+The Windows edition of Voy has no account and no advertising software. It does not contain any ad network's SDK, any analytics or crash-reporting SDK, or RevenueCat, and it does not read your device's advertising identifier. Your listening history, playback positions and settings stay in the app's data folder on your PC; nothing is synced or backed up by the app. Your free-skip count is kept in Windows Credential Manager on your PC, so that it survives a reinstall. The app requests the show catalog, its configuration and each episode's ad-skip data from our servers, and the audio and artwork from the podcast's own host, as described above; those requests carry no account, user, or device identifier. The app sends nothing else. To delete everything, uninstall the app; to also remove the free-skip count, delete the item "VoyagerSoftware.Voy/freeSkips" in Credential Manager > Windows Credentials.
+
+Microsoft delivers the app and sells its subscription through the Microsoft Store, under the [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement). Windows itself may send Microsoft diagnostic data about the apps on your PC, such as crashes, depending on your Windows privacy settings; the app adds nothing to it.
+
 ## Who receives information
 
 We do not sell your personal information. We share it only as this table shows.
@@ -120,12 +133,13 @@ We do not sell your personal information. We share it only as this table shows.
 | RevenueCat | Android | A random device ID, your purchase and subscription records, device and app information; your free-skip counts; Singular's device ID | [RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/) |
 | Apple | iPhone | Your iCloud sync data and your purchase of the app, as the provider of iCloud and the App Store | [Apple Privacy Policy](https://www.apple.com/legal/privacy/) |
 | Amazon | Fire | Through the Amazon Appstore: your download. Through Fire OS's backup on Fire tablets, if it is on: your backed-up app data | [Amazon Privacy Notice](https://www.amazon.com/privacy) |
+| Microsoft | Windows | Through the Microsoft Store: your download, your subscription and its payment. The app itself sends Microsoft nothing else | [Microsoft Privacy Statement](https://privacy.microsoft.com/privacystatement) |
 | Podcast hosts and their providers | All | Your IP address, user agent and the episode requested when you play it or view its artwork | The policy of each podcast or host |
 | Amazon Web Services | All | Hosts our servers in the United States (us-west-2) and delivers data through its CloudFront network; processes requests on our behalf | [AWS Privacy Notice](https://aws.amazon.com/privacy/) |
 
 We may also disclose information if the law requires it, to protect our rights or users' safety, or as part of a merger or sale of the business, in which case this policy continues to apply.
 
-Under some U.S. state laws, sending app events to ad networks for advertising may count as "sharing" personal information for cross-context behavioral advertising. On Android you can opt out by deleting your advertising ID in your device's settings. You can also contact us. The iPhone and Fire editions do not share personal information for advertising.
+Under some U.S. state laws, sending app events to ad networks for advertising may count as "sharing" personal information for cross-context behavioral advertising. On Android you can opt out by deleting your advertising ID in your device's settings. You can also contact us. The iPhone, Fire and Windows editions do not share personal information for advertising.
 
 ## How long we keep it
 
@@ -133,7 +147,7 @@ Under some U.S. state laws, sending app events to ad networks for advertising ma
 - **In your iCloud, Google Account or Amazon account backup:** until you delete it. On iPhone: Settings > your name > iCloud > Manage Storage > Voy. On Android: in your device's backup settings or your Google Account's storage. On Fire tablets: in your tablet's backup settings.
 - **On our servers:** we do not store requests by user and do not keep access logs of IP addresses. Our servers record only slow requests, with the route and timing but no URL, address or identifier. These system logs rotate and are overwritten automatically.
 - **Problem reports:** in our support mailbox for as long as needed to handle the report, then deleted.
-- **Meta, Singular, the ad networks Singular reports to, Google, RevenueCat, Apple and Amazon** keep what they receive under their own policies.
+- **Meta, Singular, the ad networks Singular reports to, Google, RevenueCat, Apple, Amazon and Microsoft** keep what they receive under their own policies.
 
 ## Security
 
@@ -146,6 +160,7 @@ The app talks to our servers and to the services above over encrypted HTTPS conn
 - **Backup (Android and Fire tablets):** turn the device's backup on or off in your device's settings.
 - **Delete everything on the device:** delete the app, or clear its data in your device's app settings. To remove synced or backed-up data, also delete Voy's data from iCloud storage or your Google or Amazon account backup.
 - **Subscription (Android):** manage or cancel in the Google Play Store app under your profile > Payments & subscriptions > Subscriptions.
+- **Subscription (Windows):** manage or cancel at [account.microsoft.com/services](https://account.microsoft.com/services), or from Manage Subscription in About Voy.
 - **Access, deletion and other rights.** Depending on where you live (for example the EU, UK, or California), you may have the right to access, correct, delete, or port your personal information, to object to or restrict its use, and to complain to a data protection authority. Because we have no accounts and keep no per-user records, we usually hold nothing we can link to you; contact us and we will help, including with requests about data that Meta, Singular, Google, or RevenueCat received through our app. We will not treat you differently for using these rights.
 - **Legal bases (EU/UK):** we process data to provide the app you asked for (contract), for app security, crash reporting and operation (legitimate interests), and for advertising measurement with your consent where the law requires it.
 
@@ -159,7 +174,7 @@ Our servers are in the United States. If you use Voy outside the U.S., requests 
 
 ## Problem reports
 
-If you use **Report a Problem** in About, Voy opens an email to our support address (dreamatmai@gmail.com) in your email app, already filled in with the app and operating-system versions, your device model, the episode you were playing, and the ad times the app used. You can read and edit it before sending, and nothing is sent unless you send it. On a Fire TV, which has no email app, About shows the address instead. We use a report only to fix the problem, and we receive your email address because you emailed us.
+If you use **Report a Problem** in About, Voy opens an email to our support address (dreamatmai@gmail.com) in your email app, already filled in with the app and operating-system versions, your device model, the episode you were playing, and the ad times the app used. You can read and edit it before sending, and nothing is sent unless you send it. On a Fire TV, which has no email app, About shows the address instead. The Windows edition has no Report a Problem button; write to the address below. We use a report only to fix the problem, and we receive your email address because you emailed us.
 
 ## Changes to this policy
 
